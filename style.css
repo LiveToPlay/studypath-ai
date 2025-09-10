@@ -1,0 +1,279 @@
+/* Reset and base styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f8f9fa;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Utility */
+.hidden {
+    display: none !important;
+}
+
+/* Splash Screen */
+.splash-screen {
+    background: #45626E;
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    animation: fadeIn 1.5s ease forwards;
+}
+
+.logo {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5em;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    margin-bottom: 1.5em;
+}
+
+.progress-container {
+    width: 80%;
+    height: 10px;
+    background: #2c3e50;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 1em;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: #f0c330;
+    animation: loadingBar 3s forwards;
+}
+
+.loading-text {
+    font-style: italic;
+}
+
+/* Authentication */
+.auth-form {
+    max-width: 400px;
+    margin: 2rem auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgb(0 0 0 / 0.1);
+}
+
+.auth-form h2 {
+    text-align: center;
+    margin-bottom: 1em;
+    color: #45626E;
+}
+
+.auth-form label {
+    display: block;
+    margin: 0.5em 0 0.25em;
+    font-weight: 600;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="password"],
+.auth-form input[type="email"],
+.auth-form input[type="number"] {
+    width: 100%;
+    padding: 0.5em;
+    border: 1.8px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 0.5em;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: #1a73e8;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-primary {
+    margin-top: 1em;
+    background: #45626E;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.75em;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1rem;
+    transition: background 0.25s ease;
+}
+
+.btn-primary:hover {
+    background: #2f4557;
+}
+
+.link-btn {
+    background: none;
+    border: none;
+    color: #45626E;
+    cursor: pointer;
+    font-weight: 600;
+    padding: 0;
+    margin: 0;
+    font-size: 1rem;
+    text-decoration: underline;
+}
+
+.link-btn:hover {
+    color: #2f4557;
+}
+
+.terms {
+    margin-top: 1em;
+    display: flex;
+    align-items: center;
+}
+
+.terms input {
+    margin-right: 0.5em;
+}
+
+/* Exam Selection & Form */
+
+#exam-selection {
+    max-width: 400px;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+#exam-selection h2 {
+    margin-bottom: 1.2em;
+    color: #45626E;
+}
+
+#exam-selection button {
+    width: 100%;
+    margin: 0.5em 0;
+}
+
+#exam-form-section {
+    max-width: 600px;
+    margin: 2rem auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgb(0 0 0 / 0.1);
+}
+
+#exam-form-section h2 {
+    color: #45626E;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+form fieldset {
+    margin-bottom: 1.25em;
+    border: 1px solid #ccc;
+    padding: 1em;
+    border-radius: 8px;
+}
+
+form legend {
+    font-weight: 700;
+    margin-bottom: 0.5em;
+}
+
+form label {
+    display: block;
+    margin: 0.5em 0 0.25em;
+}
+
+form input[type="number"] {
+    width: 100%;
+    padding: 0.45em;
+    border-radius: 6px;
+    border: 1.8px solid #ccc;
+    font-size: 1rem;
+}
+
+#midterm-fieldset.hidden {
+    display: none;
+}
+
+/* Recommendations section */
+#recommendations-section {
+    max-width: 600px;
+    margin: 2rem auto;
+    background: #f0f0d7;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 0.08);
+    color: #222;
+    text-align: center;
+}
+
+#predictedMarks {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1em;
+    color: #45626E;
+}
+
+#recommendationsList {
+    text-align: left;
+    list-style: disc outside;
+    padding-left: 1.5em;
+    margin-bottom: 2em;
+}
+
+#recommendations-section button {
+    padding: 0.75em 2em;
+    margin: 0.5em;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#restartBtn {
+    background: #45626E;
+    color: white;
+}
+
+#logoutBtn {
+    background: #777;
+    color: white;
+}
+
+/* Animations */
+@keyframes loadingBar {
+    0% {
+        width: 0%;
+    }
+    100% {
+        width: 100%;
+    }
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}

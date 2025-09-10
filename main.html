@@ -1,0 +1,166 @@
+!DOCTYPE html
+html lang=en
+head
+    meta charset=UTF-8 
+    meta name=viewport content=width=device-width, initial-scale=1 
+    titleStudyPath AItitle
+    link rel=stylesheet href=style.css 
+head
+body
+    !-- Splash Screen --
+    section id=splash-screen class=splash-screen
+        div class=splash-content
+            h1 class=logoStudyPath AIh1
+            p class=taglineYour Personalized Study Companionp
+            div class=progress-container
+                div class=progress-bardiv
+            div
+            p class=loading-textLoading...p
+        div
+    section
+
+    !-- Authentication --
+    section id=auth-section class=hidden
+        !-- Login Form --
+        div id=login-form class=auth-form
+            h2Login to StudyPath AIh2
+            form id=loginForm
+                label for=usernameUsernamelabel
+                input type=text id=username required 
+
+                label for=passwordPasswordlabel
+                div class=password-wrapper
+                    input type=password id=password required 
+                    button type=button id=togglePassword class=toggle-passwordShowbutton
+                div
+
+                button type=submit class=btn-primaryLoginbutton
+            form
+            p
+                Don't have account button id=showSignupBtn class=link-btnSign Upbutton
+            p
+            p
+                Forgot password button id=showResetBtn class=link-btnResetbutton
+            p
+        div
+
+        !-- Signup Form --
+        div id=signup-form class=auth-form hidden
+            h2Create Accounth2
+            form id=signupForm
+                label for=emailEmaillabel
+                input type=email id=email required 
+
+                label for=signupUsernameUsernamelabel
+                input type=text id=signupUsername required 
+
+                label for=signupPasswordPasswordlabel
+                input type=password id=signupPassword required 
+
+                label for=confirmPasswordConfirm Passwordlabel
+                input type=password id=confirmPassword required 
+
+                label class=terms
+                    input type=checkbox id=termsCheck 
+                    I agree to the Terms & Conditions
+                label
+
+                button type=submit class=btn-primarySign Upbutton
+            form
+            p
+                Already have an account button id=showLoginBtn class=link-btnLoginbutton
+            p
+        div
+
+        !-- Password Reset Form --
+        div id=reset-form class=auth-form hidden
+            h2Reset Passwordh2
+            form id=resetForm
+                label for=resetUsernameUsernamelabel
+                input type=text id=resetUsername required 
+
+                label for=resetEmailEmaillabel
+                input type=email id=resetEmail required 
+
+                label for=newPasswordNew Passwordlabel
+                input type=password id=newPassword required 
+
+                label for=confirmNewPasswordConfirm New Passwordlabel
+                input type=password id=confirmNewPassword required 
+
+                button type=submit class=btn-primaryReset Passwordbutton
+            form
+            p
+                Remembered button id=backToLoginBtn class=link-btnBack to Loginbutton
+            p
+        div
+    section
+
+    !-- Exam Selection Section --
+    section id=exam-selection class=hidden
+        h2Select Exam Optionh2
+        button id=oneExamBtn class=btn-primaryONE - UT-1button
+        button id=twoExamBtn class=btn-primaryTWO - UT-1 + Mid Termbutton
+    section
+
+    !-- Exam Form Section --
+
+    section id=exam-form-section class=hidden
+        h2 id=exam-form-titleEnter Exam Marksh2
+        form id=examForm
+            fieldset
+                legendUT-1 Marks (in %) legend
+                label for=engEnglishlabel
+                input type=number id=eng min=0 max=100 required 
+                label for=langLanguagelabel
+                input type=number id=lang min=0 max=100 required 
+                label for=scienceSciencelabel
+                input type=number id=science min=0 max=100 required 
+                label for=mathMathlabel
+                input type=number id=math min=0 max=100 required 
+                label for=sscSocial Sciencelabel
+                input type=number id=ssc min=0 max=100 required 
+            fieldset
+
+            fieldset
+                legendStudy Habitslegend
+                label for=hoursStudiedDaily Hours Studiedlabel
+                input type=number id=hoursStudied min=0 max=24 required 
+                label for=samplePapersSample Question Papers Practicedlabel
+                input type=number id=samplePapers min=0 max=12 required 
+            fieldset
+
+            fieldset id=midterm-fieldset class=hidden
+                legendMid-term Marks (if applicable)legend
+                label for=engMidEnglish Mid-termlabel
+                input type=number id=engMid min=0 max=100 
+                label for=langMidLanguage Mid-termlabel
+                input type=number id=langMid min=0 max=100 
+                label for=scienceMidScience Mid-termlabel
+                input type=number id=scienceMid min=0 max=100 
+                label for=mathMidMath Mid-termlabel
+                input type=number id=mathMid min=0 max=100 
+                label for=sscMidSocial Science Mid-termlabel
+                input type=number id=sscMid min=0 max=100 
+            fieldset
+
+            label for=targetMarksTarget Markslabel
+            input type=number id=targetMarks min=0 max=100 required 
+
+            button type=submit class=btn-primarySubmit Marksbutton
+        form
+        button id=backToExamSelection class=link-btnBackbutton
+    section
+
+    !-- Recommendations Section --
+    section id=recommendations-section class=hidden
+        h2Your Predicted Marks & Recommendationsh2
+        p id=predictedMarksp
+        ul id=recommendationsListul
+        button id=restartBtn class=btn-primaryEnter New Databutton
+        button id=logoutBtn class=btn-secondaryLogoutbutton
+    section
+
+    script src=app.jsscript
+body
+html
